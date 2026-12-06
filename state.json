@@ -87,7 +87,9 @@
     "401879226",
     "401882794",
     "401876393",
-    "401884718"
+    "401884718",
+    "401882783",
+    "401879210"
   ],
   "f1": [
     "2026_14",
@@ -100,10 +102,10 @@
     "2026_21",
     "2026_22"
   ],
-  "matchday_sent_date": "2026-12-05",
-  "birthday_sent_date": "2026-12-05",
-  "monthly_age_sent_date": "2026-12-05",
-  "special_day_sent_date": "2026-12-05",
+  "matchday_sent_date": "2026-12-06",
+  "birthday_sent_date": "2026-12-06",
+  "monthly_age_sent_date": "2026-12-06",
+  "special_day_sent_date": "2026-12-06",
   "last_announced_version": "2.11",
   "beatport_status": {
     "Sonico BCN|techno-peak-time-driving|top-100": false,
@@ -158,7 +160,10 @@
     "401892835",
     "401892839",
     "401892845",
-    "401892853"
+    "401892853",
+    "401892860",
+    "401892865",
+    "401892867"
   ],
   "f1_qualifying": [
     "2026_19_quali",
@@ -166,6 +171,6 @@
     "2026_21_quali",
     "2026_22_quali"
   ],
-  "results_digest_date": "2026-12-05",
+  "results_digest_date": "2026-12-06",
   "weather_alert_status": {}
 }

@@ -23,7 +23,8 @@
     "401910054",
     "401910070",
     "401910086",
-    "401937103"
+    "401937103",
+    "401937111"
   ],
   "nfl": [
     "401872940",
@@ -92,7 +93,8 @@
     "401884718",
     "401882783",
     "401879210",
-    "401876383"
+    "401876383",
+    "401915495"
   ],
   "f1": [
     "2026_14",
@@ -107,9 +109,9 @@
     "2026_23"
   ],
   "matchday_sent_date": "2026-12-10",
-  "birthday_sent_date": "2026-12-10",
-  "monthly_age_sent_date": "2026-12-10",
-  "special_day_sent_date": "2026-12-10",
+  "birthday_sent_date": "2026-12-11",
+  "monthly_age_sent_date": "2026-12-11",
+  "special_day_sent_date": "2026-12-11",
   "last_announced_version": "2.11",
   "beatport_status": {
     "Sonico BCN|techno-peak-time-driving|top-100": false,
@@ -169,7 +171,9 @@
     "401892865",
     "401892867",
     "401892873",
-    "401892877"
+    "401892877",
+    "401892895",
+    "401892896"
   ],
   "f1_qualifying": [
     "2026_19_quali",
@@ -178,6 +182,6 @@
     "2026_22_quali",
     "2026_23_quali"
   ],
-  "results_digest_date": "2026-12-08",
+  "results_digest_date": "2026-12-11",
   "weather_alert_status": {}
 }

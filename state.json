@@ -119,10 +119,10 @@
     "2026_22",
     "2026_23"
   ],
-  "matchday_sent_date": "2026-12-24",
-  "birthday_sent_date": "2026-12-24",
-  "monthly_age_sent_date": "2026-12-24",
-  "special_day_sent_date": "2026-12-24",
+  "matchday_sent_date": "2026-12-25",
+  "birthday_sent_date": "2026-12-25",
+  "monthly_age_sent_date": "2026-12-25",
+  "special_day_sent_date": "2026-12-25",
   "last_announced_version": "2.11",
   "beatport_status": {
     "Sonico BCN|techno-peak-time-driving|top-100": false,
@@ -141,7 +141,7 @@
     "Sonico BCN|melodic-house-techno|hype-100": false,
     "Sonico BCN|minimal-deep-tech|hype-100": false
   },
-  "beatport_sent_date": "2026-12-24",
+  "beatport_sent_date": "2026-12-25",
   "nhl": [
     "401892629",
     "401892631",
@@ -206,6 +206,6 @@
     "2026_22_quali",
     "2026_23_quali"
   ],
-  "results_digest_date": "2026-12-24",
+  "results_digest_date": "2026-12-25",
   "weather_alert_status": {}
 }
